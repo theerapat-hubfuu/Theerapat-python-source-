@@ -11,6 +11,8 @@ print(f"Every 2nd: {colors[::2]}")      # ('red', 'blue', 'purple')
 
 # Tuple unpacking
 point = (10, 20)
+x = poin[0]
+y = poin[1]
 x, y = point
 print(f"x: {x}, y: {y}")                # x: 10, y: 20
 
