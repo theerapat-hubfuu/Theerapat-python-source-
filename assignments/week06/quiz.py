@@ -25,12 +25,24 @@ def calculate_circle(radius):
 รับ parameters: username (จำเป็น), age (ค่าเริ่มต้น 18), premium (ค่าเริ่มต้น False)
 return string ที่จัดรูปแบบข้อมูลผู้ใช้
 รูปแบบ: "[username] (age: [age]) - [Premium User / Standard User]"
+้เขียนโปรแกรมในส่วยของการทดลองใช้งาน 3ลูกค้า
+print(create_user_profile("It Potae", 40))
+print(create_user_profile("Potae"))
+print(create_user_profile("NiNa",23, True))
 
 """
 
 def create_user_profile(username, age=18, premium=False):
-    # Your Problem 3 solution
-    pass
+   user_type = "Standard User"
+
+   if premium == True:
+      user_type = "Premium User"
+   return f"{username}, (Age: {age}) - {user_type}"
+          
+   print(create_user_profile("Potae", 19))
+   print(create_user_profile("Yeen"))
+   print(create_user_profile("NiNa",20, True))
+   pass
 
 """ เขียน function ชื่อ analyze_scores ที่มีคุณสมบัติดังนี้:
 
